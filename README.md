@@ -117,3 +117,9 @@ Apache License 2.0.
 
 [Igor Korkin](https://igorkorkin.github.io/)  
 Independent Security Researcher
+
+## Related research repositories
+
+- [DesktopRangerLab](https://github.com/IgorKorkin/DesktopRangerLab) — experimental PoCs and samples.
+- [research-index](https://github.com/IgorKorkin/research-index) — research plans, publications and methodology.
+- [AGENTS.md](AGENTS.md) — local agent working rules.
