@@ -29,3 +29,10 @@
 ## End of every session
 
 Update `docs/agent/STATUS.md` with the current branch/HEAD, inherited and new changes, checks actually performed, evidence paths, limitations and the next concrete step. Mark prior-session reports separately from checks repeated now. Record durable architectural decisions and their rationale in `docs/agent/DECISIONS.md`; retain history and explicitly supersede obsolete decisions. Keep this file focused on durable working rules.
+
+## Research First / Manual Verification First (2027–2028)
+
+- Follow the shared [research methodology](https://github.com/IgorKorkin/research-index/blob/main/AGENTS.md). Prefer independent minimal PoCs in [DesktopRangerLab](https://github.com/IgorKorkin/DesktopRangerLab).
+- For standalone PoCs, manual verification is sufficient for acceptance: build, controlled run, expected/actual result, simple logs, OS version and commit. Preserve necessary scientific controls and repetitions; mark unperformed checks NOT RUN.
+- Fix only blockers and material correctness/security issues. No unnecessary refactoring, dependency upgrades, new test frameworks or automation. Preserve existing tests. Leave cheap manual steps manual.
+- Use authorized isolated VMs and synthetic data; stop when the scientific result is sufficient. Existing Core/Stable regression, object lifetime and functional evidence requirements remain unchanged.
